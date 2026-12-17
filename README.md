@@ -24,5 +24,5 @@ Active contributor across AI agent, MCP, and Python infrastructure projects (26+
 ---
 
 ### Links
-- **PyPI:** [`mnemocore`](https://pypi.org/project/mnemocore/)
+- **PyPI:** [`mnemocore`](https://pypi.org/project/mnemocore/) · [`agent-evidence-core`](https://pypi.org/project/agent-evidence-core/)
 - **Hugging Face:** [`Granis87/MnemoCore-Demo`](https://huggingface.co/spaces/Granis87/MnemoCore-Demo) · [`Granis87/MnemoCore`](https://huggingface.co/Granis87/MnemoCore)
