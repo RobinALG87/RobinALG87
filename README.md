@@ -2,8 +2,8 @@
 
 Chief Technology Officer working within the **healthtech** sector, focusing on **local-first, zero-dependency, and auditable Python systems** for autonomous coding agents and regulated AI workflows.
 
-- **128+ merged external PRs** across **14 OSI-licensed repositories** (`trustgraph-ai/trustgraph`: 59, `pierridotite/mobile-agent-testers`: 32, `rlaope/oh-my-hermes`: 18, `study8677/repobrain`: 5, plus `hapifhir`, `openmrs`, `OpenHands`, `mem0`, `medplum`, `openemr`, `paperclip`, `telegram-mcp`, `mcp-memory-service`, `PraisonAI`).
-- **5 published open-source packages** on PyPI + GitHub (**~1,900 PyPI downloads / 30d** across the suite), all with green CI and Private Vulnerability Reporting enabled.
+- **144 merged external PRs** across **16 OSI-licensed repositories** (`trustgraph-ai/trustgraph`: 62, `pierridotite/mobile-agent-testers`: 35, `rlaope/oh-my-hermes`: 21, `study8677/repobrain`: 8, `sl4m3/memroi`: 3, `hapifhir`: 3, `openmrs`: 2, `OpenHands`: 2, plus `mem0`, `medplum`, `openemr`, `paperclip`, `telegram-mcp`, `mcp-memory-service`, `PraisonAI`, `gptme`).
+- **5 published open-source packages** on PyPI + GitHub (**~3,495 PyPI downloads / 30d** across the suite, `1,953` on `mnemocore` alone), all with green CI and Private Vulnerability Reporting enabled.
 
 ---
 
@@ -11,9 +11,9 @@ Chief Technology Officer working within the **healthtech** sector, focusing on *
 
 | Project | License | Focus | Distribution & Core Mechanisms |
 | :--- | :--- | :--- | :--- |
-| **[MnemoCore](https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory)** | MIT | Bitemporal persistent memory & provenance isolation | `pip install mnemocore` (`v7.5.0`) — Single-file SQLite engine, zero runtime deps, hybrid FTS5 + BinaryHDV retrieval, offline LongMemEval-S replay (`n=500`), **6/6** ABA bench (`6.11 ms` median), read-only stdio MCP server, [HF Space demo](https://huggingface.co/spaces/Granis87/MnemoCore-Demo) |
+| **[MnemoCore](https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory)** | MIT | Bitemporal persistent memory & provenance isolation | `pip install mnemocore` (`v8.4.0`) — Single-file SQLite engine, zero runtime deps, hybrid FTS5 + BinaryHDV retrieval, `doctor --deep`, `session-brief`, `suggest-update`, **6/6** ABA bench (`6.11 ms` median), read-only stdio MCP server, [HF Space demo](https://huggingface.co/spaces/Granis87/MnemoCore-Demo). Independent [MemROI `v9-season1`](https://huggingface.co/spaces/memroi/memroi-leaderboard) (`v8.1.0` measured, `24` probes / `5` repeats): **45.31** **`#1/17` `k=1`**, `#3/17` `k=10`, **108.2/110** judged (`#1/15` memory arms), **101.4/110** literal (`#1/15`), `$0` build cost (`v8.2.0–v8.4.0` not yet live-measured). |
 | **[agent-firewall](https://github.com/RobinALG87/agent-firewall)** | MIT | Deterministic runtime MCP security boundary | `pip install agent-firewall-core` (`v1.0.0`) — Zero-dep local stdio MCP proxy with SHA-256 tool pinning, durable SQLite WAL taint tracking, secret scrubbing, and hash-chained audit logs |
-| **[agent-evidence](https://github.com/RobinALG87/agent-evidence)** | MIT | Trace verification, claim grounding & release gating | `pip install agent-evidence-core` (`v1.0.0`) — Zero-dep fail-closed trace verification, **in-toto DSSE** attestations, SARIF 2.1.0 reporting, CLI, Python API, MCP server & GitHub Action |
+| **[agent-evidence](https://github.com/RobinALG87/agent-evidence)** | MIT | Trace verification, claim grounding & release gating | `pip install agent-evidence-core` (`v1.0.1`) — Zero-dep fail-closed trace verification, **in-toto DSSE** attestations, SARIF 2.1.0 reporting, CLI, Python API, MCP server & GitHub Action |
 | **[theoremgate](https://github.com/RobinALG87/theoremgate)** | MIT | Human + AI engineering coordination & verification | `pip install theoremgate` (`0.5.0b3`) — Self-hosted MCP + HTTP + CLI coordination and independent verification with optional read-only MnemoCore adapter, [HF Space](https://huggingface.co/spaces/Granis87/theoremgate) |
 | **[pq-sentinel](https://github.com/RobinALG87/pq-sentinel)** | Apache-2.0 | Post-quantum / hybrid security research suite | `pip install --pre pqenv` (`0.3.0b4`, *beta, not externally audited*) — ML-KEM/ML-DSA hybrid envelopes (`PQEV1`/`PQEV2`), Argon2id key vault, CycloneDX 1.6 CBOM scanner, SSRF-safe TLS probe, Tamarin symbolic models |
 
@@ -36,7 +36,7 @@ Chief Technology Officer working within the **healthtech** sector, focusing on *
 ### MnemoCore in Action (The ABA Bug Demo)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory/main/docs/assets/aba_demo.gif" alt="MnemoCore v7.5.0 ABA Bug Demo" width="760" />
+  <img src="https://raw.githubusercontent.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory/main/docs/assets/aba_demo.gif" alt="MnemoCore ABA Bug Demo" width="760" />
 </p>
 
 ---
@@ -44,5 +44,5 @@ Chief Technology Officer working within the **healthtech** sector, focusing on *
 ### Links & Profiles
 - **LinkedIn:** [linkedin.com/in/robingranberg1](https://www.linkedin.com/in/robingranberg1)
 - **PyPI:** [`mnemocore`](https://pypi.org/project/mnemocore/) · [`agent-firewall-core`](https://pypi.org/project/agent-firewall-core/) · [`agent-evidence-core`](https://pypi.org/project/agent-evidence-core/) · [`theoremgate`](https://pypi.org/project/theoremgate/) · [`pqenv`](https://pypi.org/project/pqenv/)
-- **Official MCP Registry:** `io.github.RobinALG87/mnemocore-mcp` (`v7.5.0`)
+- **Official MCP Registry:** `io.github.RobinALG87/mnemocore-mcp` (`v8.4.0`)
 - **Hugging Face:** [`Granis87/MnemoCore-Demo`](https://huggingface.co/spaces/Granis87/MnemoCore-Demo) · [`Granis87/agent-memory-security-eval`](https://huggingface.co/datasets/Granis87/agent-memory-security-eval) · [`Granis87/MnemoCore`](https://huggingface.co/Granis87/MnemoCore) · [`Granis87/theoremgate`](https://huggingface.co/spaces/Granis87/theoremgate)
